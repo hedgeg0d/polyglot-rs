@@ -1,4 +1,4 @@
-//! # Polyglot-rs
+//! # polyglot-book-rs
 //!
 //! A Rust library for reading and using Polyglot opening book format for chess engines.
 //!
@@ -11,7 +11,7 @@
 //! ## Quick Start
 //!
 //! ```rust,no_run
-//! use polyglot_rs::PolyglotBook;
+//! use polyglot_book_rs::PolyglotBook;
 //!
 //! // Load a book file
 //! let book = PolyglotBook::load("book.bin").expect("Failed to load book");

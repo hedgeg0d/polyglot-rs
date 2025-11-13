@@ -1,10 +1,10 @@
-# polyglot-rs
+# polyglot-book-rs
 
 A Rust library for reading and using Polyglot opening book format for chess engines.
 
-[![Crates.io](https://img.shields.io/crates/v/polyglot-rs.svg)](https://crates.io/crates/polyglot-rs)
-[![Documentation](https://docs.rs/polyglot-rs/badge.svg)](https://docs.rs/polyglot-rs)
-[![License](https://img.shields.io/crates/l/polyglot-rs.svg)](https://github.com/hedgeg0d/polyglot-rs#license)
+[![Crates.io](https://img.shields.io/crates/v/polyglot-book-rs.svg)](https://crates.io/crates/polyglot-book-rs)
+[![Documentation](https://docs.rs/polyglot-book-rs/badge.svg)](https://docs.rs/polyglot-book-rs)
+[![License](https://img.shields.io/crates/l/polyglot-book-rs.svg)](https://github.com/hedgeg0d/polyglot-rs#license)
 
 ## Features
 
@@ -20,13 +20,13 @@ Add this to your `Cargo.toml`:
 
 ```toml
 [dependencies]
-polyglot-rs = "0.1.0"
+polyglot-book-rs = "0.1.0"
 ```
 
 ### Basic Usage
 
 ```rust
-use polyglot_rs::PolyglotBook;
+use polyglot_book_rs::PolyglotBook;
 
 // Load a book file
 let book = PolyglotBook::load("Perfect2023.bin")?;
@@ -49,7 +49,7 @@ for entry in all_moves {
 Implement the `BoardPosition` trait for your board representation:
 
 ```rust
-use polyglot_rs::{BoardPosition, Piece, PolyglotBook};
+use polyglot_book_rs::{BoardPosition, Piece, PolyglotBook};
 
 struct MyBoard {
     // Your board representation
@@ -92,7 +92,7 @@ if let Some(entry) = book.get_best_move(&my_board) {
 You can also compute Polyglot hashes directly:
 
 ```rust
-use polyglot_rs::hash::polyglot_hash_from_fen;
+use polyglot_book_rs::hash::polyglot_hash_from_fen;
 
 let fen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1";
 let hash = polyglot_hash_from_fen(fen)?;
