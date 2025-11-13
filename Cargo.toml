@@ -1,0 +1,15 @@
+[package]
+name = "polyglot-rs"
+version = "0.1.0"
+edition = "2021"
+authors = ["hedgeg0d"]
+description = "A Rust library for reading and using Polyglot opening book format for chess engines"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/hedgeg0d/polyglot-rs"
+homepage = "https://github.com/hedgeg0d/polyglot-rs"
+documentation = "https://docs.rs/polyglot-rs"
+keywords = ["chess", "polyglot", "opening", "book", "engine"]
+categories = ["games", "parsing"]
+readme = "README.md"
+
+[dependencies]
